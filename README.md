@@ -1,7 +1,7 @@
 # Customer & Product Insights Platform
 
 ## 📌 Project Overview
-Comprehensive sales analytics project leveraging Power BI to analyze customer purchasing behavior, product performance, and overall sales trends. Built an interactive dashboard with drill-down reports that highlight key KPIs such as revenue growth, top-performing products, customer segmentation, and regional sales distribution. Data cleaning and preprocessing were performed using SQL, followed by integration into Power BI for visualization and insight generation. This project demonstrates end-to-end data wrangling, BI reporting, and actionable business insights.
+Sales analytics project built on Microsoft's **AdventureWorks (AdventureWorksDW2019) sample data**. SQL views prepare the date, customer, product and internet-sales tables (2016-2017), and a Power BI dashboard reports revenue, top products, top customers and Sales vs Budget.
 
 ## 🎯 Objective
 - To perform end-to-end data analysis on sales and customer datasets.  
@@ -12,23 +12,19 @@ Comprehensive sales analytics project leveraging Power BI to analyze customer pu
 - **Power BI** – Data visualization & dashboarding  
 - **SQL / T-SQL** – Data cleaning, preprocessing, and transformation  
 - **Excel** – Raw data handling and validation  
-- **Python (pandas, matplotlib, seaborn)** – Optional data exploration & wrangling  
 
 ## 📂 Project Structure
 ```
-├── Data/                  # Raw & cleaned datasets
-├── SQL_Scripts/           # Data preparation queries
-├── PowerBI_Dashboard.pbix # Interactive dashboard
-├── Visualizations/        # Exported dashboard images
-└── README.md              # Project documentation
+├── sales-analysis.sql   # SQL views (date, customer, product, internet sales 2016-2017)
+├── sales-analysis.pbix  # Power BI dashboard
+├── Budget.xlsx          # Budget data used for Sales vs Budget
+└── README.md
 ```
 ## 📊 Data Summary
-- Dataset size: **100K+ sales records** across multiple regions & product categories  
-- Data cleaning: Removed **5% duplicate & inconsistent entries** using SQL queries  
-- Data transformation: Normalized customer & product tables for better relational joins  
-- KPI accuracy: Validated **~97% consistency** with original reports after data processing
+- Source: AdventureWorksDW2019 (Microsoft sample data warehouse) plus a budget spreadsheet
+- SQL: four views (date, customer, product, internet sales for 2016-2017)
+- Power BI: Executive Summary, Customer Analysis and Product Analysis reports
 
-  
 ## 🔑 Key Insights
 - Identified top 10 products contributing most to total revenue.  
 - Discovered regional sales trends and seasonal demand patterns.  
